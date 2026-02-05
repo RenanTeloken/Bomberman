@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1736203920 source:c:\raylib\bomberman\funcoes.c
+	"indice.h"
+
+1736059596 source:c:\raylib\bomberman\main.c
+	"indice.h"
+
+1736058455 c:\raylib\bomberman\indice.h
+	"raylib.h"
+	"mapa.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1735789396 c:\raylib\bomberman\funcoes.c
+	"indice.h"
+	"indice.h"
+
+1736364577 c:\raylib\bomberman\mapa.h
+	"player.h"
+	"enemies.h"
+	"bombs.h"
+
+1736364577 c:\raylib\bomberman\player.h
+
+1736055632 c:\raylib\bomberman\enemies.h
+
+1736054488 c:\raylib\bomberman\bombs.h
+
